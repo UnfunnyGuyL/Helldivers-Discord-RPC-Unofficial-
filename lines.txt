@@ -1,0 +1,36 @@
+# What your status says during a mission. One is picked for each mission.
+# Add, change or remove lines as you like, then restart the app.
+# {enemy} becomes "the Terminids", "the Automatons" or "the Illuminate".
+# Keep them short, about 40 characters, or Discord cuts them off.
+
+[Any]
+Spreading liber-tea to {enemy}
+Spreading democracy to {enemy}
+Serving {enemy} a cup of liber-tea
+Delivering freedom to {enemy}
+Explaining democracy to {enemy}
+Showing {enemy} the exit
+
+# For when the enemy is not known yet. These can't use {enemy}.
+[No enemy]
+Spreading managed democracy
+Serving liber-tea
+Delivering freedom, no returns
+
+[Terminids]
+Doing pest control for Super Earth
+Squashing bugs for democracy
+Turning Terminids into fuel
+Bug spray applied democratically
+
+[Automatons]
+Turning Automatons into scrap
+Voiding the Automatons' warranty
+Recycling Automatons for freedom
+Unplugging the Automatons
+
+[Illuminate]
+Turning off the Illuminate's lights
+Evicting the Illuminate
+Sending squids back to the sea
+Dimming the Illuminate for democracy

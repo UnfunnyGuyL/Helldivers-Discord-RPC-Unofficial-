@@ -1,0 +1,25 @@
+# Status lines in this language, see lines.txt for how it works.
+# Lines under Any fit every enemy and are also used when the enemy is not known.
+[Any]
+Serve una tazza di liber-tè
+Libertà a domicilio, senza resi
+Diffonde democrazia controllata
+Oggi in offerta: libertà
+
+[Terminids]
+Schiaccia insetti per la democrazia
+Disinfestazione per la Super Terra
+Insetticida democratico in azione
+Trasforma gli insetti in carburante
+
+[Automatons]
+Trasforma i robot in rottami
+Stacca la spina ai robot
+Ricicla robot per la libertà
+La garanzia dei robot è scaduta
+
+[Illuminate]
+Rimanda i calamari in mare
+Spegne la luce agli alieni
+Sfratta gli alieni
+Oggi calamari fritti

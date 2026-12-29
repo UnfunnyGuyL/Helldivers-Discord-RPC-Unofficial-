@@ -1,0 +1,30 @@
+# Words that tell the app whether you are on your ship or in a mission.
+# These are best guesses. If the ship/mission part switches at the wrong
+# time, edit them. Put + between words that must be on screen together.
+# Playing in another language? Add the titles of your results screens under
+# "Mission won" and "Mission lost", in your language. Accents do not matter.
+[In a mission]
+Reinforce + Resupply
+
+[On the ship]
+Acquisitions + Social
+Acquisitions + Orders
+Operated by + Acquisitions
+Operated by + Social
+
+# Words on the results screen, used to count wins and losses. They only count
+# once per mission, and only after the in-mission display has gone.
+[Mission won]
+Outstanding Patriotism
+Superior Valour
+Superior Valor
+Honourable Duty
+Honorable Duty
+Unremarkable Performance
+Disappointing Service
+Mission Completed
+Mission Accomplished
+
+[Mission lost]
+Disgraceful Conduct
+Mission Failed

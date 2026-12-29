@@ -1,0 +1,25 @@
+# Status lines in this language, see lines.txt for how it works.
+# Lines under Any fit every enemy and are also used when the enemy is not known.
+[Any]
+자유 한 잔 대접하는 중
+자유 배달 중 (반품 불가)
+관리 민주주의 전파 중
+오늘의 특가: 자유
+
+[Terminids]
+민주주의를 위해 벌레 잡는 중
+슈퍼지구 공인 해충 방역 중
+민주적인 살충제 살포 중
+벌레를 연료로 바꾸는 중
+
+[Automatons]
+로봇을 고철로 만드는 중
+로봇 전원 뽑는 중
+자유를 위해 로봇 재활용 중
+로봇 보증 기간이 끝났습니다
+
+[Illuminate]
+오징어를 바다로 돌려보내는 중
+외계인 집 불 끄는 중
+외계인 강제 퇴거 중
+오늘의 메뉴: 오징어 구이

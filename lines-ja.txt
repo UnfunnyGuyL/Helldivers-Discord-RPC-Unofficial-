@@ -1,0 +1,25 @@
+# Status lines in this language, see lines.txt for how it works.
+# Lines under Any fit every enemy and are also used when the enemy is not known.
+[Any]
+自由を一杯いかが？
+自由をお届け中（返品不可）
+管理民主主義を布教中
+本日のおすすめ：自由
+
+[Terminids]
+民主主義のために害虫駆除中
+スーパーアース公認の害虫駆除業者
+民主的な殺虫剤を散布中
+虫を燃料に加工中
+
+[Automatons]
+ロボットをスクラップにしています
+ロボットの電源を抜いています
+自由のためにロボットをリサイクル中
+ロボットの保証は無効になりました
+
+[Illuminate]
+イカを海に送り返しています
+エイリアンの電気を消しています
+エイリアンに立ち退きを要求中
+本日のメニュー：イカ焼き

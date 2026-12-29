@@ -1,0 +1,25 @@
+# Status lines in this language, see lines.txt for how it works.
+# Lines under Any fit every enemy and are also used when the enemy is not known.
+[Any]
+Sirviendo una taza de liber-té
+Libertad a domicilio, sin devoluciones
+Repartiendo democracia gestionada
+Hoy de oferta: libertad
+
+[Terminids]
+Aplastando bichos por la democracia
+Control de plagas de la Supertierra
+Insecticida democrático en acción
+Convirtiendo bichos en combustible
+
+[Automatons]
+Convirtiendo robots en chatarra
+Desenchufando a los robots
+Reciclando robots por la libertad
+Anulando la garantía de los robots
+
+[Illuminate]
+Devolviendo calamares al mar
+Apagándoles la luz a los alienígenas
+Desahuciando a los alienígenas
+Hoy hay calamares a la romana

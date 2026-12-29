@@ -1,0 +1,82 @@
+# One mission per line, exactly as the game shows it. Add new ones here.
+# After = you can add the objective name shown during the mission.
+# A [heading] sets which enemy the missions under it belong to.
+[Any]
+Start Fuel Pumps
+Upload Escape Pod Data
+Conduct Geological Survey
+Retrieve Recon Craft Intel
+Spread Democracy
+Retrieve Valuable Data
+Emergency Evacuation = Evacuate Priority Citizens = Establish Communication Uplink
+Terminate Illegal Broadcast
+Retrieve Essential Personnel
+Launch ICBM
+Evacuate High-Value Assets
+Blitz: Search and Destroy
+
+[Terminids]
+Restart Pumps
+Eliminate Brood Commanders
+Activate Terminid Control System
+Deactivate Terminid Control System
+Deploy Dark Fluid
+Collect Meteorological Data
+Blitz: Secure Research Site
+Collect Gloom Spore Readings
+Extract E-711
+Extract Research Probe Data
+Collect Gloom-Infused Oil
+Activate TCS+ Station
+Conduct Mobile E-711 Extraction
+Restore Air Quality
+Activate Oil Pumps
+Eradicate Terminid Swarm
+Purge Hatcheries
+Chart Terminid Tunnels
+Eliminate Chargers
+Destroy Spore Lung
+Cleanse Infested District
+Enable Oil Extraction
+Nuke Nursery
+Eliminate Bile Titans
+Eliminate Impaler
+
+[Automatons]
+Commando: Extract Intel
+Commando: Acquire Evidence
+Commando: Secure Black Box
+Take Down Fleet Carriers
+Neutralize Ground-to-Orbit Defenses
+Sabotage Air Base
+Sabotage Supply Bases
+Confiscate Assets
+Seize Industrial Complex
+Eliminate Devastators
+Annex Untapped Mineral Sites
+Sabotage Orgo-Plasma Synthesis
+Destroy Transmission Network
+Eradicate Automaton Forces
+Rapid Acquisition
+Eliminate Automaton Hulks
+Eliminate Automaton Factory Strider
+Halt Cyborg Production
+Blitz: Destroy Bio-Processors
+Destroy Command Bunkers
+Neutralize Command Site
+
+[Illuminate]
+Evacuate Colonists
+Free Colony
+Democratize the Void
+Blitz: Destroy Illuminate Warp Gateways
+Blitz: Destroy Illuminate Warp Ships
+Infiltrate Illuminate Lair
+Take Down Overship
+Destroy Harvesters
+Blitz: Suppress Toxic Pollination
+Repel Invasion Fleet
+Eradicate Illuminate Forces
+Destroy Exospire
+Extract Anomalous Material
+Destroy Gazer Spire

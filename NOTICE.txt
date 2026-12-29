@@ -1,0 +1,4 @@
+find_text.onnx and read_text.onnx come from the PaddleOCR project (PP-OCR),
+in the ONNX form shared by the RapidOCR project. Both are under the Apache
+License 2.0, see LICENSE.txt. read_text.onnx was changed: only the characters
+of a number of European languages were kept in its last layer.

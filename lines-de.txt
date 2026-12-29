@@ -1,0 +1,25 @@
+# Status lines in this language, see lines.txt for how it works.
+# Lines under Any fit every enemy and are also used when the enemy is not known.
+[Any]
+Freiheit für alle, ohne Rückgabe
+Serviert eine Tasse Liber-Tee
+Demokratie frei Haus geliefert
+Heute im Angebot: Freiheit
+
+[Terminids]
+Zerquetscht Käfer für die Demokratie
+Kammerjäger im Auftrag der Super-Erde
+Insektenspray, demokratisch verteilt
+Aus Käfern wird Treibstoff
+
+[Automatons]
+Macht aus Blechbüchsen Altmetall
+Zieht den Robotern den Stecker
+Recycelt Roboter für die Freiheit
+Die Garantie der Roboter ist erloschen
+
+[Illuminate]
+Schickt Tintenfische zurück ins Meer
+Macht den Aliens das Licht aus
+Kündigt den Aliens die Wohnung
+Heute gibt es Tintenfischringe

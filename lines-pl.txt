@@ -1,0 +1,25 @@
+# Status lines in this language, see lines.txt for how it works.
+# Lines under Any fit every enemy and are also used when the enemy is not known.
+[Any]
+Podaje filiżankę wolności
+Wolność z dostawą, bez zwrotów
+Szerzy kontrolowaną demokrację
+Dziś w promocji: wolność
+
+[Terminids]
+Rozgniata robale dla demokracji
+Dezynsekcja na zlecenie Super Ziemi
+Demokratyczny spray na robale
+Przerabia robale na paliwo
+
+[Automatons]
+Przerabia roboty na złom
+Wyciąga robotom wtyczkę
+Recykling robotów dla wolności
+Gwarancja robotów właśnie wygasła
+
+[Illuminate]
+Odsyła kałamarnice do morza
+Gasi światło obcym
+Eksmituje obcych
+Dziś w menu: kalmary

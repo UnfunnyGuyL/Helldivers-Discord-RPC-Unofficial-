@@ -1,0 +1,25 @@
+# Status lines in this language, see lines.txt for how it works.
+# Lines under Any fit every enemy and are also used when the enemy is not known.
+[Any]
+请你喝一杯自由
+自由送货上门，概不退换
+正在传播管理式民主
+今日特价：自由
+
+[Terminids]
+为民主消灭虫子
+超级地球指定除虫专家
+正在喷洒民主杀虫剂
+把虫子变成燃料
+
+[Automatons]
+把机器人变成废铁
+正在拔掉机器人的电源
+为自由回收机器人
+机器人已过保修期
+
+[Illuminate]
+把鱿鱼送回大海
+给外星人关灯
+请外星人搬家
+今日菜单：烤鱿鱼

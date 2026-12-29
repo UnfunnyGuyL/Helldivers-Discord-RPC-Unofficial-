@@ -1,0 +1,6 @@
+numpy==2.6.0
+onnxruntime==1.30.0
+pillow==13.0.0
+mss==10.2.0
+rapidfuzz==4.0.1
+msvc-runtime==14.51.36231

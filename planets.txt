@@ -1,0 +1,279 @@
+# One planet per line: name | picture
+# The picture is a file name from the pictures folder, without the ending.
+Acamar IV | moor_baseplanet
+Achernar Secundus | moor_baseplanet
+Achird III | sandy_mineral
+Acrab XI | moor_red
+Acrux IX | arctic_glacier_coldrocky
+Acubens Prime | primordial_purple
+Adhara | moor_arid
+Aesir Pass | primordial_dead
+Afoyay Bay | moor_baseplanet
+Ain-5 | primordial_dead
+Alairt III | primordial_blue
+Alamak VII | primordial_purple
+Alaraph | primordial_dead
+Alathfar XI | arctic_glacier_base
+Alderidge Cove | deciduous_autumn
+Alta V | primordial_base
+Andar | moor_tundra
+Angel's Venture | moor_tundra
+Arkturus | arctic_glacier_base
+Asperoth Prime | swamp_base
+Atrama | swamp_haunted
+Aurora Bay | moor_tundra
+Azterra | sandy_mineral
+Azur Secundus | sandy_spiky
+Baldrick Prime | primordial_base
+Barabos | swamp_base
+Bashyr | swamp_haunted
+Basquine VIII | deciduous_autumn
+Bekvam III | primordial_purple
+Bellatrix | moor_baseplanet
+Big Rock | oasis_base
+Blistica | moor_arid
+Bore Rock | swamp_base
+Borea | arctic_glacier_base
+Botein | sandy_acid
+Brilliance | deciduous_base
+Brink-2 | primordial_blue
+Bunda Secundus | moor_tundra
+Calypso | sandy_mineral
+Canopus | sandy_spiky
+Caph | swamp_base
+Caramoor | sandy_base
+Castor | sandy_mineral
+Cerberus IIIc | sandy_spiky
+Charbal-VII | sandy_acid
+Charon Prime | moor_red
+Choepessa IV | arctic_glacier_coldrocky
+Choohe | sandy_base
+Chort Bay | sandy_acid
+Cirrus | primordial_dead
+Claorell | sandy_moon
+Clasa | swamp_base
+Crimsica | moor_red
+Crucible | moor_tundra
+Curia | sandy_moon
+Cyberstan | cyberstan
+Darius II | sandy_acid
+Darrowsport | sandy_acid
+Demiurg | moor_tundra
+Deneb Secundus | arctic_glacier_coldrocky
+Diaspora X | sandy_base
+Diluvia | moor_tundra
+Dolph | sandy_moon
+Draupnir | moor_baseplanet
+Duma Tyr | moor_tundra
+Durgen | sandy_base
+East Iridium Trading Bay | swamp_base
+Effluvia | sandy_mineral
+Electra Bay | moor_baseplanet
+Elysian Meadows | moor_red
+Emeria | sandy_mineral
+Emorath | primordial_purple
+Enuliale | moor_red
+Epsilon Phoencis VI | arctic_glacier_base
+Erata Prime | sandy_spiky
+Erson Sands | sandy_spiky
+Esker | sandy_acid
+Estanu | arctic_glacier_coldrocky
+Eukoria | arctic_glacier_coldrocky
+Euphoria III | sandy_moon
+Fenmire | moor_baseplanet
+Fenrir III | sandy_moon
+Fori Prime | sandy_mineral
+Fornskogur II | swamp_base
+Fort Justice | primordial_purple
+Fort Sanctuary | moor_red
+Fort Union | moor_baseplanet
+Freedom Peak | moor_red
+Fronteria | oasis_base
+Fury | magma_base
+Gacrux | swamp_base
+Gaellivare | primordial_base
+Gar Haren | swamp_haunted
+Gatria | moor_red
+Gemma | primordial_blue
+Gemstone Bluffs | moor_baseplanet
+Genesis Prime | primordial_blue
+Grafmere | arctic_glacier_coldrocky
+Grand Errant | moor_arid
+Gunvald | moor_red
+Hadar | arctic_glacier_base
+Haka | primordial_dead
+Haldus | swamp_base
+Halies Port | arctic_glacier_coldrocky
+Heeth | arctic_glacier_base
+Hellmire | moor_arid
+Herthon Secundus | moor_arid
+Hesoe Prime | arctic_glacier_base
+Heze Bay | sandy_base
+Hort | moor_baseplanet
+Hydrobius | sandy_spiky
+Hydrobius - Void | sandy_spiky
+Hydrofall Prime | sandy_mineral
+Igla | arctic_glacier_coldrocky
+Ilduna Prime | moor_tundra
+Imber | moor_arid
+Inari | arctic_glacier_coldrocky
+Ingmar | moor_red
+Iridica | primordial_purple
+Iro | swamp_haunted
+Irulta | primordial_base
+Ivis | swamp_base
+Julheim | arctic_glacier_base
+Karlia | moor_arid
+Keid | sandy_base
+Kelvinor | arctic_glacier_base
+Kerth Secundus | moor_tundra
+Khandark | swamp_haunted
+Kharst | moor_red
+Kirrik | primordial_base
+Klaka 5 | swamp_haunted
+Klen Dahth II | sandy_base
+Kneth Port | moor_arid
+Krakabos | swamp_base
+Krakatwo | arctic_glacier_coldrocky
+Kraz | sandy_mineral
+Kuma | sandy_mineral
+Kuper | primordial_blue
+Lastofe | sandy_base
+Leng Secundus | sandy_acid
+Lesath | arctic_glacier_coldrocky
+Liberty Ridge | moor_red
+Luxuriant | deciduous_base
+Maia | sandy_moon
+Malevelon Creek | primordial_blue
+Mantes | primordial_base
+Marfark | arctic_glacier_base
+Marre IV | moor_arid
+Martale | moor_tundra
+Martyr's Bay | arctic_glacier_coldrocky
+Mastia | sandy_base
+Matar Bay | moor_baseplanet
+Maw | moor_arid
+Meissa | primordial_base
+Mekbuda | sandy_mineral
+Menkent | moor_arid
+Merak | primordial_blue
+Merga IV | swamp_haunted
+Meridia | primordial_bug
+Midasburg | moor_tundra
+Minchir | primordial_blue
+Mintoria | moor_baseplanet
+Mog | arctic_glacier_base
+Moradesh | sandy_base
+Mordia 9 | primordial_purple
+Mort | primordial_dead
+Mortax Prime | sandy_spiky
+Mox | magma_base
+Myradesh | sandy_spiky
+Myrium | sandy_mineral
+Nabatea Secundus | swamp_base
+Navi VII | primordial_base
+New Haven | primordial_blue
+New Kiruna | arctic_glacier_base
+New Stockholm | arctic_glacier_base
+Nivel 43 | primordial_dead
+Nublaria I | swamp_haunted
+Oasis | primordial_base
+Obari | moor_baseplanet
+Okul VI | arctic_glacier_base
+Omicron | bug_hiveworld
+Oshaune | bug_hiveworld
+Oslo Station | arctic_glacier_coldrocky
+Osupsam | sandy_base
+Outpost 32 | sandy_base
+Overgoe Prime | moor_red
+Pandion-XXIV | primordial_dead
+Parsh | swamp_base
+Partion | moor_arid
+Pathfinder V | moor_baseplanet
+Peacock | primordial_blue
+Penta | primordial_dead
+Phact Bay | sandy_base
+Pherkad Secundus | swamp_base
+Pilen V | sandy_spiky
+Pioneer II | sandy_mineral
+Polaris Prime | sandy_spiky
+Pollux 31 | primordial_base
+Prasa | sandy_mineral
+Primordia | primordial_base
+Propus | sandy_base
+Prosperity Falls | primordial_blue
+Providence | moor_red
+Pöpli IX | moor_arid
+RD-4 | sandy_moon
+Ras Algethi | moor_tundra
+Rasp | sandy_moon
+Ratch | swamp_haunted
+Reaf | moor_baseplanet
+Regnus | primordial_base
+Rirga Bay | sandy_acid
+Rogue 5 | primordial_base
+Sangis | primordial_dead
+Seasse | rift_active
+Senge 23 | sandy_mineral
+Senge 23 - Void | sandy_mineral
+Setia | swamp_haunted
+Seyshel Beach | primordial_purple
+Shallus | primordial_purple
+Shelt | moor_tundra
+Shete | sandy_acid
+Siemnot | primordial_blue
+Sirius | sandy_moon
+Skaash | sandy_acid
+Skat Bay | primordial_dead
+Skitter | swamp_haunted
+Slif | sandy_acid
+Socorro III | swamp_haunted
+Solghast | swamp_haunted
+Spherion | primordial_base
+Stor Tha Prime | arctic_glacier_coldrocky
+Stout | moor_red
+Sulfura | primordial_purple
+Super Earth | super_earth
+Tarsh | swamp_haunted
+Termadon | moor_baseplanet
+Terrek | sandy_moon
+The Weir | moor_baseplanet
+Tibit | primordial_purple
+Tien Kwan | arctic_glacier_coldrocky
+Trandor | moor_tundra
+Troost | primordial_dead
+Turing | primordial_purple
+UVP Alpha - Void | deciduous_crimson
+UVP Beta - Void | primordial_dead
+UVP Delta - Void | swamp_haunted
+UVP Gamma - Void | oasis_bleak
+Ubanea | moor_red
+Ursica XI | primordial_purple
+Ustotu | sandy_spiky
+Valgaard | moor_red
+Valmox | moor_red
+Vandalon IV | arctic_glacier_base
+Varylia 5 | moor_baseplanet
+Vega Bay | arctic_glacier_base
+Veil | primordial_dead
+Veld | primordial_blue
+Vernen Wells | sandy_mineral
+Vindemitarix Prime | primordial_purple
+Viridia Prime | sandy_base
+Vog-Sojoth | arctic_glacier_base
+Volterra | moor_baseplanet
+WAYWARD | magma_base
+Wasat | sandy_acid
+Wezen | moor_arid
+Widow's Harbor | sandy_moon
+Wilford Station | sandy_acid
+Wraith | sandy_acid
+X-45 | swamp_base
+Yed Prior | moor_red
+Zagon Prime | bug_hiveworld
+Zea Rugosia | sandy_spiky
+Zefia | primordial_purple
+Zegema Paradise | primordial_base
+Zosma | sandy_moon
+Zygos | oasis_base
+Zzaniah Prime | sandy_base
